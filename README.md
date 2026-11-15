@@ -58,8 +58,10 @@ test/              Vitest unit + end-to-end tests (fabricated fixtures only)
 
 ## Running locally
 
+Use Node.js 24 LTS and the committed lockfile for reproducible installation. The [GitHub checks](.github/workflows/checks.yml) run type checking and fabricated-fixture tests without account credentials; they do not deploy the Worker or verify live Gmail ingestion or digest delivery.
+
 ```bash
-npm install
+npm ci
 npm test          # unit + end-to-end tests, no network/AI calls needed
 npm run typecheck
 npm run dev        # wrangler dev — requires `npx wrangler login` once,
