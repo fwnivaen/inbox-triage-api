@@ -334,9 +334,9 @@ is stored; the evidence and original headers remain transient.
 `GET /digest/latest` prefers the strongly consistent connected-app digest over
 the optional native Gmail cron's KV result. The native cron therefore cannot
 overwrite connected-app results. This repo does not install an assistant
-schedule. The assistant's 8:00 AM Eastern report uses this contract. As of
-November 3, 2026, a separate 7:30 AM Email digest is still enabled and must
-be consolidated to avoid duplicate morning reports. Advance a last-success
+schedule. Configure intake and chat delivery in the consuming assistant, with
+one delivery owner. Check its current schedule separately; this contract does
+not verify that a report was delivered. Advance a last-success
 checkpoint **only after** all pages
 are fetched and every batch is acknowledged; on partial/failure retain it and
 retry with a 24-hour overlap. Deduplication makes this safe. Report failures and
