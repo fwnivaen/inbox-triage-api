@@ -184,8 +184,7 @@ LOW
 
 ## Deploying
 
-Sir's Cloudflare account (`fwnivaen@gmail.com`) is connected. One-time setup
-per machine:
+Sign in to your own Cloudflare account. One-time setup per machine:
 
 ```bash
 npx wrangler login     # opens the browser for a one-click OAuth approval
